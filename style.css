@@ -1,0 +1,309 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    color:  #616161;
+}
+
+/* Left Side */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo {
+    width: 150px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 14px;
+    color: black;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+    color: blue;
+}
+
+/* Right side */
+.nav-links-right {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links-right a {
+    text-decoration: none;
+    font-size: 14px;
+    color: black;
+}
+
+.nav-links-right a:hover {
+    text-decoration: underline;
+    color: blue;
+}
+
+/* banner */
+.banner {
+    height: 500px;
+    background-image: url(images/background1.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+}
+
+.banner-content {
+    min-width: 500px;
+}
+
+.banner-content h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.banner-content p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    color: white;
+}
+
+.banner-btn {
+    background-color: black;
+    color: white;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    padding: 12px 22px;
+}
+
+.banner-btn:hover {
+    background-color: rgb(16, 16, 191);
+}
+
+/* card */
+.cards-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 80px;
+    gap: 25px;
+}
+
+.card {
+    width: 23%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    background-color: white;
+}
+
+.card img {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.card button {
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 12px 22px;
+}
+
+.card button:hover {
+    background-color: rgb(56, 56, 239);
+}
+.onenote-section {
+    background-image: url(images/card6.jpg);
+    height: 70vh;
+    background-size: cover;
+    background-position: cover;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 80px;
+}
+
+.onenote-card {
+    background-color: white;
+    padding: 40px;
+    width: 380px;
+    box-shadow: 0 , 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.onenote-card h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.onenote-card p {
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.onenote-card button {
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px 18px;
+}
+.onenote-card button:hover {
+    background-color: rgb(56, 56, 239);
+}
+
+/* footer */
+.footer {
+    background-color: aliceblue;
+    padding: 40px 80px;
+    justify-content: space-between;
+    display: flex;
+}
+
+.footer-column {
+    width: 16%;
+}
+
+.footer-column h4 {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    font-size: 13px;
+    margin-bottom: 10px;
+    color: #616161;
+    cursor: pointer;
+}
+
+.footer-column li:hover {
+    text-decoration: underline;
+
+
+}
+
+/* hamburger */
+.hamburger {
+    display: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* tablet */
+@media (max-width:1024px) {
+    .cards-section {
+        flex-wrap: wrap;
+    }
+    .card {
+        width: 48px;
+    }
+    .footer {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    .footer-column {
+        width: 30%;
+    }
+}
+
+/* mobile */
+
+@media (max-width:768px) {
+    .hamburger {
+        display: block;
+    }
+    .nav-links,
+    .nav-right {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .nav-links.active,
+    .nav-right.active {
+        display: flex;
+    }
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .banner {
+        padding-left: 30px;
+        height: 400px;
+    }
+
+    .banner-content h1 {
+        font-size: 24px;
+    }
+
+    .cards-section {
+        flex-direction: column;
+        padding: 30px;
+    }
+
+    .card {
+        width: 100%;
+    }
+    .onenote-section {
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .onenote-card {
+        width: 100%;
+    }
+
+    .footer {
+        flex-direction: column;
+        padding: 30px;
+    }
+
+    .footer-column {
+        width: 100%;
+    }
+}
